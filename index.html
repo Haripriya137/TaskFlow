@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow-Student Productivity Manager</title>
+
+      <!-- Google Font: DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+</head> 
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Your personal student productivity manager</p>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+            <h2>Dashboard</h2>
+            <p>Manage your academic tasks in one place.</p>
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p>0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p>0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p>0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Overdue</h3>
+                    <p>0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>Add a New Task</h2>
+
+            <form id="task-form">
+                <input type="text" id="task-title" placeholder="Enter task title">
+
+                <select id="task-category">
+                    <option value="">Select Category</option>
+                    <option value="Assignment">Assignment</option>
+                    <option value="Practical">Practical</option>
+                    <option value="Exam">Exam</option>
+                    <option value="Project">Project</option>
+                </select>
+
+                <input type="date" id="task-date">
+
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-list-section">
+
+            <h2>My Tasks</h2>
+
+            <div id="task-list">
+                <p>No tasks added yet.</p>
+            </div>
+
+        </section>
+    </main>
+    
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
